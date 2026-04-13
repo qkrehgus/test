@@ -1,0 +1,58 @@
+body {
+  background: white;
+  font-family: sans-serif;
+}
+
+.box {
+  background: white;
+  padding: 10px;
+  border-radius: 10px;
+  width: 500px;
+}
+
+.item {
+  background: white;
+  margin: 5px;
+  padding: 8px;
+  border-radius: 8px;
+}
+
+.red {
+  background: red;
+  color: white;
+  padding: 3px 8px;
+  border-radius: 10px;
+}
+
+.blue {
+  background: blue;
+  color: white;
+  padding: 3px 8px;
+  border-radius: 10px;
+}
+
+.date {
+  float: right;
+  font-size: 12px;
+  color: gray;
+}
+
+input {
+  margin-bottom: 5px;
+  padding: 5px;
+  border-radius: 10px;
+  border: none;
+  background: #eee;
+}
+
+button {
+  padding: 8px;
+  border: none;
+  background: skyblue;
+  border-radius: 10px;
+}
+
+.text {
+  font-size: 12px;
+  margin-top: 20px;
+}
